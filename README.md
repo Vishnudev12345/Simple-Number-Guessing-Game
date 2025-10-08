@@ -1,3 +1,5 @@
+# Simple-Number-Guessing-Game
+
 import random
 
 def guess_the_number():
@@ -21,5 +23,5 @@ def guess_the_number():
             print("Please enter a valid number.")
 
 guess_the_number()
-# Simple-Number-Guessing-Game
+
 This is a simple number guessing game used to play when you get free time!!!!
